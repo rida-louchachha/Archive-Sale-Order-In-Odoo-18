@@ -1,11 +1,8 @@
-# Copyright 2017-2020 Onestein (<https://www.onestein.eu>)
-# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
-
 {
     "name": "Sale Order Archive",
     "summary": "Archive Sale Orders",
-    "author": "Onestein, Odoo Community Association (OCA)",
-    "website": "https://github.com/OCA/sale-workflow",
+    "author": "Rida Louchachha",
+    "website": "https://www.linkedin.com/in/rida-louchachha-3a708b227/",
     "category": "Sales",
     "version": "18.0.1.0.0",
     "license": "AGPL-3",
